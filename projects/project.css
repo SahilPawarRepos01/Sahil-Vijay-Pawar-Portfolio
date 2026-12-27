@@ -1,0 +1,273 @@
+
+/* Project Page */
+
+.project-header {
+    padding: 25px 8%;
+}
+
+.back-link {
+    color: #f59e0b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.project-container {
+    width: 84%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.project-hero {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.project-category {
+    color: #f59e0b;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.project-hero h1 {
+    font-size: clamp(40px, 7vw, 65px);
+    margin: 15px 0;
+}
+
+.project-subtitle {
+    color: #a1a1aa;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+.project-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.project-tags span {
+    padding: 8px 16px;
+    border: 1px solid #383838;
+    border-radius: 30px;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.project-cover img {
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+
+.project-section {
+    margin: 70px 0;
+}
+
+.project-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #f5f5f5;
+}
+
+.project-section p,
+.technical-list {
+    color: #a1a1aa;
+    line-height: 1.8;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    padding: 25px;
+    background: #181818;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: #f59e0b;
+    transform: translateY(-4px);
+}
+
+.feature-card h3 {
+    color: #f59e0b;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    margin: 0;
+}
+
+.technical-list {
+    padding-left: 22px;
+}
+
+.technical-list li {
+    margin-bottom: 12px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #181818;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.project-footer {
+    padding: 35px 0;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.project-footer a {
+    color: #f59e0b;
+    text-decoration: none;
+}
+
+.project-footer p {
+    color: #888;
+    font-size: 13px;
+}
+
+    /* Update CSS Desktop for Image Section */
+
+.gallery-container {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #f59e0b #222;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+}
+
+.gallery-item {
+    flex: 0 0 calc(50vw - 80px);
+    max-width: 650px;
+    min-width: 300px;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #333;
+    background: #181818;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+/* itch.io Play Button */
+
+.project-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.itch-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+
+    background: #f59e0b;
+    color: #111;
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.itch-button:hover {
+    background: #ffb52e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.2);
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+
+    .project-container {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .project-section {
+        margin: 45px 0;
+    }
+
+    .feature-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-section h2 {
+        font-size: 23px;
+    }
+
+    .gallery-item {
+        flex: 0 0 85vw;
+        min-width: 0;
+    }
+
+    .project-container .itch-button {
+        width: 100%;
+        padding: 16px 20px;
+        font-size: 14px;
+    }
+}
+
